@@ -11,7 +11,7 @@
 8. AGI (Artificial General Intelligence)  
 
 ### 🧠 LLMs
-1. GPT-4  
+1. GPT-5  
 2. Claude  
 3. Gemini  
 4. LLaMA  
