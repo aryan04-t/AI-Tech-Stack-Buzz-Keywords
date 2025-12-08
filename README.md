@@ -42,13 +42,6 @@
 9. Wispr Flow  
 10. Linear (Planning Management Tool)  
 
-### 🚀 Deployment
-1. Model Quantization  
-2. ONNX (Open Neural Network Exchange)  
-3. TensorRT  
-4. Ollama  
-5. LocalAI  
-
 ### ✨ Emerging Concepts
 1. Agentic AI  
 2. Tool Use  
